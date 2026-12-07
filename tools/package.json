@@ -1,0 +1,11 @@
+{
+  "name": "oni-ronin-build",
+  "private": true,
+  "type": "module",
+  "description": "Bundles assets/js into one classic script and packs the 3D assets so index.html also works when opened from disk.",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "0.186.0"
+  }
+}

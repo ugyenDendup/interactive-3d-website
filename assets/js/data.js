@@ -1,0 +1,185 @@
+// Contract data shared by the services UI and the 3D spiral gallery.
+
+export const CATEGORIES = [
+  { id: 'bounties', label: 'Bounties' },
+  { id: 'duels', label: 'Duels' },
+  { id: 'exorcisms', label: 'Exorcisms' },
+  { id: 'escorts', label: 'Escorts' },
+  { id: 'heists', label: 'Heists' },
+];
+
+// `video: true` cards swap their still for a looping clip when they reach the front or are hovered.
+// `tint` colours the frosted glass.
+export const CONTRACTS = [
+  {
+    slug: 'blood-moon-bounty',
+    keywords: 'warlord deserter moon red city fire burning edo rooftop castle',
+    lines: ['Blood Moon', 'Bounty'],
+    category: 'bounties',
+    client: 'Magistrate of Edo',
+    reward: '4,000 ryō',
+    danger: 4,
+    text: 'A deserter turned warlord hides behind the red moon while his city burns. Bring back his mask, and nothing else.',
+    tint: [0.9, 0.16, 0.1],
+  },
+  {
+    slug: 'kitsune-shrine',
+    keywords: 'fox spirit nine tails priestess possession torii foxfire shrine inari yokai',
+    lines: ['Kitsune', 'Shrine'],
+    category: 'exorcisms',
+    client: 'Inari shrine maidens',
+    reward: 'Fox-blessed talismans',
+    danger: 3,
+    text: 'A nine-tailed fox spirit has taken the high shrine. Walk a thousand torii before dawn and cleanse it without cutting her down.',
+    tint: [0.25, 0.55, 1],
+  },
+  {
+    slug: 'crimson-duel',
+    keywords: 'duel feud lily lilies flowers sunset dusk samurai armour honour',
+    lines: ['Crimson', 'Duel'],
+    category: 'duels',
+    client: 'The Honour Court',
+    reward: 'Title: Blade of Higan',
+    danger: 4,
+    text: 'A blood feud settled the old way. One breath, one draw, in a field of spider lilies at dusk.',
+    tint: [1, 0.45, 0.12],
+    video: true,
+  },
+  {
+    slug: 'mountain-pass',
+    keywords: 'caravan merchant fog bandits mountains silk escort road',
+    lines: ['Mountain', 'Pass'],
+    category: 'escorts',
+    client: 'House Sakai',
+    reward: '2,500 ryō',
+    danger: 2,
+    text: 'Walk a silk caravan through bandit country, where the fog has teeth and the stone lanterns watch.',
+    tint: [0.45, 0.62, 0.6],
+  },
+  {
+    slug: 'golden-vault',
+    keywords: 'gold treasure temple monks buddha heist steal coins curse',
+    lines: ['The Golden', 'Vault'],
+    category: 'heists',
+    client: 'The River Syndicate',
+    reward: 'A share of the hoard',
+    danger: 3,
+    text: 'Crack a temple treasury the monks swear is cursed. Take the gold. Leave the sealed chests shut.',
+    tint: [1, 0.68, 0.22],
+  },
+  {
+    slug: 'hall-of-masks',
+    keywords: 'masks shrine candles collector steal heist whisper cursed mask',
+    lines: ['Hall of', 'Masks'],
+    category: 'heists',
+    client: 'A masked collector',
+    reward: 'One mask of your choosing',
+    danger: 3,
+    text: 'A candlelit shrine keeps a thousand oni masks. Steal the one that whispers your name. Do not try it on.',
+    tint: [1, 0.55, 0.25],
+  },
+  {
+    slug: 'night-market-thief',
+    keywords: 'thief fox mask market lanterns chase rooftops osaka',
+    lines: ['Night Market', 'Thief'],
+    category: 'bounties',
+    client: 'Merchant guild of Osaka',
+    reward: '1,800 ryō',
+    danger: 2,
+    text: 'A thief in a fox mask robs the lantern market every new moon. Chase them across the rooftops.',
+    tint: [1, 0.58, 0.25],
+  },
+  {
+    slug: 'castle-of-rain',
+    keywords: 'storm rain lightning castle infiltrate stealth sneak blade lord mori',
+    lines: ['Castle', 'of Rain'],
+    category: 'heists',
+    client: 'A nameless letter',
+    reward: 'Unknown',
+    danger: 5,
+    text: "Slip into Lord Mori's keep under cover of the storm and take back the blade he stole from the dead.",
+    tint: [0.4, 0.55, 0.95],
+    video: true,
+  },
+  {
+    slug: 'snowfield-siege',
+    keywords: 'snow winter blizzard general horse war siege army battle',
+    lines: ['Snowfield', 'Siege'],
+    category: 'duels',
+    client: 'The Shogunate',
+    reward: 'A pardon for one crime',
+    danger: 5,
+    text: 'End a siege with a single fight. Challenge the giant general who rides out of the blizzard.',
+    tint: [0.75, 0.85, 1],
+  },
+  {
+    slug: 'river-of-lanterns',
+    keywords: 'boat river dead souls ferryman lanterns water underworld',
+    lines: ['River of', 'Lanterns'],
+    category: 'escorts',
+    client: 'The Ferryman',
+    reward: 'Passage, someday',
+    danger: 3,
+    text: 'Guard a boat of departed souls across the black river before the last lantern burns out.',
+    tint: [0.62, 0.4, 1],
+  },
+  {
+    slug: 'village-of-embers',
+    keywords: 'fire burning village oni demon temple exorcise rage flames',
+    lines: ['Village of', 'Embers'],
+    category: 'exorcisms',
+    client: 'Monks of Mount Kōya',
+    reward: 'A sacred relic',
+    danger: 5,
+    text: 'An oni woke beneath the temple and the whole valley burns. Walk into the fire and send it back to sleep.',
+    tint: [1, 0.22, 0.08],
+  },
+  {
+    slug: 'sakura-requiem',
+    keywords: 'cherry blossom sakura ghost samurai grave revenge widow duel',
+    lines: ['Sakura', 'Requiem'],
+    category: 'duels',
+    client: 'A widow of Kyoto',
+    reward: "Her late husband's blade",
+    danger: 3,
+    text: 'Beneath the last blossoms of the year, a ghost samurai waits for the duel he never finished.',
+    tint: [1, 0.55, 0.8],
+  },
+  {
+    slug: 'iron-warlord',
+    keywords: 'armour armor warlord rain night temple escort abbot helm iaijutsu',
+    lines: ['The Iron', 'Warlord'],
+    category: 'escorts',
+    client: 'The Mountain Abbot',
+    reward: '3,200 ryō',
+    danger: 4,
+    text: 'An armoured warlord blocks the only road to the mountain temple. Get the abbot through, even if it rains steel.',
+    tint: [0.45, 0.55, 1],
+  },
+  {
+    slug: 'gates-of-yomi',
+    keywords: 'co-op coop multiplayer raid friends underworld hell fire gate oni boss',
+    lines: ['Gates', 'of Yomi'],
+    category: 'bounties',
+    client: "Enma's court",
+    reward: 'Your soul, returned',
+    danger: 5,
+    text: 'A four-ronin raid on the underworld itself. Hunt the oni warlord at the burning gate.',
+    tint: [1, 0.36, 0.1],
+    video: true,
+    coop: true,
+  },
+];
+
+export const pad = (i) => String(i + 1).padStart(2, '0');
+export const fileName = (i) => `${pad(i)}-${CONTRACTS[i].slug}`;
+export const titleOf = (c) => c.lines.join(' ');
+export const categoryLabel = (id) => CATEGORIES.find((c) => c.id === id)?.label ?? id;
+
+// Spiral layout: each card sits 60° further round the blade and 0.55 units lower.
+const DEG = Math.PI / 180;
+export const SPIRAL = { radius: 1.5, drop: 0.55, step: 60 * DEG, front: -9 * DEG };
+// Scroll progress 0–1 maps onto a "focus" that starts above the first card (the hilt) and ends past the last.
+export const FOCUS_RANGE = [-2.4, 14.9];
+export const focusFor = (p) => FOCUS_RANGE[0] + (FOCUS_RANGE[1] - FOCUS_RANGE[0]) * p;
+export const progressFor = (f) => (f - FOCUS_RANGE[0]) / (FOCUS_RANGE[1] - FOCUS_RANGE[0]);

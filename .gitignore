@@ -1,0 +1,5 @@
+# build tool dependencies (recreate with: cd tools && npm install)
+tools/node_modules/
+# OS clutter
+Thumbs.db
+.DS_Store
